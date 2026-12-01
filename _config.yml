@@ -1,1 +1,24 @@
+
+title: My Documentation
+description: My GitHub Pages
+
 theme: jekyll-theme-modernist
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  syntax_highlighter: rouge
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
