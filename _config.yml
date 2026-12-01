@@ -1,8 +1,15 @@
-
-title: My Documentation
-description: My GitHub Pages
+title: Effective C++ 中文版（第三版）
+description: >-
+  《Effective C++ 中文版（第三版）》全文在线阅读。Scott Meyers 经典 C++ 著作，
+  侯捷翻译，55 条改善程序与设计的有效做法，逐条讲解 C++ 编程准则与最佳实践。
+url: "https://ecpp.318611.xyz"
+lang: zh-CN
 
 theme: jekyll-theme-modernist
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
 markdown: kramdown
 highlighter: rouge

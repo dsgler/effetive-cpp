@@ -22,3 +22,17 @@ title: "Effective C++ 中文版（第三版）"
 - [A 本书之外](16-A-本书之外.md) — PDF 页 303–306
 - [B 新旧版条款对照](17-B-新旧版条款对照.md) — PDF 页 307–309
 - [索引](18-索引.md) — PDF 页 310–327
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Effective C++ 中文版（第三版）",
+  "alternateName": "Effective C++: 55 Specific Ways to Improve Your Programs and Designs, Third Edition",
+  "author": { "@type": "Person", "name": "Scott Meyers" },
+  "translator": { "@type": "Person", "name": "侯捷" },
+  "inLanguage": "zh-CN",
+  "bookEdition": "3",
+  "url": "https://ecpp.318611.xyz/"
+}
+</script>
